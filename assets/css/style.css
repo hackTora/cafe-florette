@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital@0;1&display=swap');
+
+:root {
+    --dark: #222;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: #f4f4f4;
+    max-width: 100vw;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    /* gap: 10px; */
+}
+
+ul li {
+    /* margin: 0px 1px; */
+    padding: 0px 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul li a {
+    color: #fff;
+}
+
+ul li:hover {
+    background: #444;
+    padding: 0px 10px;
+}
+
+.active {
+    background: #444;
+    padding: 0px 10px ;
+}
+
+h1 a {
+    color: #fff;
+}
+
+header {
+    display: flex;
+    padding: 0 0 0 10px;
+    line-height: 10vh;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--dark);
+}
+
+main {
+    min-height: 80vh;
+}
+
+#hero {
+    height: 90vh;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: url('../img/cafe1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.hero {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* text-align: center; */
+}
+
+.hero .barre {
+    text-align: center;
+    padding: 5px;
+    width: 100px;
+    background: var(--dark);
+}
+
+.hero h2 {
+    text-align: center;
+    font-size: 2.9rem;
+}
+
+.hero p {
+    font-size: 1rem;
+    text-align: justify;
+}
+
+.hero .btn {
+    padding: 10px 15px;
+    color: var(--dark);
+    border-radius: 20px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.hero .btn:hover {
+    background: var(--dark);
+    color: #fff;
+}
+
+#feature {
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.card {
+    width: 400px;
+    text-align: center;
+}
+
+.card i {
+    font-size: 3rem;
+    color: var(--dark);
+}
+
+.my-10 {
+    margin: 10px 0;
+}
+
+#person {
+    height: 50vh;
+    background: url('../img/cafe3.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#reservation {
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.container {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+    gap: 10px;
+}  
+
+#reservation .btn {
+    padding: 10px 15px;
+    color: #fff;
+    border-radius: 20px;
+    font-weight: 700;
+    background: var(--dark);
+    border: none;
+    cursor: pointer;
+}
+
+#reservation .btn:hover {
+    background: #444;
+    color: #fff;
+}
+
+#where {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+#where .card {
+    width: 400px;
+    height: 300px;
+    /* background: #ccc; */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    background-size: cover;
+    background-position: center center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#contact {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#contact .contact {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#contact h2 {
+    font-size: 1.7rem;
+    color: var(--dark);
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background: none;
+    outline: none;
+    border-radius: 2px;
+    font-size: 1rem;
+    font-family: 'Open Sans', sans-serif;
+}
+
+form textarea {
+    resize: none;
+    min-height: 100px;
+}
+
+form button {
+    padding: 10px 15px;
+    color: #fff;
+    border-radius: 20px;
+    font-weight: 700;
+    background: var(--dark);
+    border: none;
+    width: 100px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--dark);
+    color: #fff;
+}

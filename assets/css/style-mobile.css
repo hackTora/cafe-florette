@@ -1,0 +1,46 @@
+
+header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0;
+}
+
+header ul {
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+header ul li {
+    width: 100%;
+}
+
+#hero .hero {
+    width: 300px;
+}
+
+#hero h2 {
+    font-size: 2rem;
+}
+
+#feature {
+    /* padding: 20px; */
+    flex-direction: column;
+}
+
+#feature .card {
+    width: 300px;
+}
+
+#where {
+    flex-direction: column;
+}
+
+#where .card {
+    width: 300px;
+}
+
+#contact .contact {
+    width: 300px;
+}
